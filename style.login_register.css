@@ -1,0 +1,147 @@
+/* login dan register */
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+/* BODY */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* BACKGROUND */
+body.login {
+  background: url('assets/login.jpg') no-repeat center/cover;
+}
+
+body.register {
+  background: url('assets/register.jpg') no-repeat center/cover;
+}
+
+/* CONTAINER */
+.container {
+  width: 100%;
+  padding: 20px;
+}
+
+/* CARD GLASS EFFECT */
+.card {
+  position: relative;
+  padding: 30px;
+  max-width: 350px;
+  margin: auto;
+
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.2);
+
+  box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+  color: white;
+}
+
+/* efek kaca */
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  background: linear-gradient(
+    120deg,
+    rgba(255,255,255,0.2),
+    rgba(255,255,255,0.05)
+  );
+  pointer-events: none;
+}
+
+/* LOGO */
+.card img {
+  display: block;
+  margin: 0 auto 10px;
+  width: 80px;
+}
+
+/* TEXT */
+h3 {
+  text-align: center;
+}
+
+p {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* FORM */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* INPUT */
+input {
+  margin: 5px 0 15px;
+  padding: 10px;
+  border-radius: 10px;
+
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: white;
+  outline: none;
+}
+
+input::placeholder {
+  color: rgba(255,255,255,0.6);
+}
+
+/* BUTTON */
+button {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+
+  background: rgba(255,255,255,0.2);
+  color: white;
+
+  cursor: pointer;
+  transition: 0.3s;
+  margin-bottom: 10px;
+}
+
+button:hover {
+  background: rgba(255,255,255,0.4);
+}
+
+/* GOOGLE BUTTON */
+.google {
+  background: transparent;
+  border: 1px solid white;
+}
+
+/* LINK */
+.link {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .card {
+    width: 90%;
+    padding: 20px;
+  }
+}
